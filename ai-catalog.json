@@ -1,0 +1,37 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Интеллект-клуб онлайн Станислава Тёплых",
+    "identifier": "intellectclubonline-group.ru"
+  },
+  "entries": [
+    {
+      "identifier": "urn:ai:intellectclubonline-group.ru:knowledge:llms-txt",
+      "displayName": "Индекс сайта (llms.txt)",
+      "type": "text/plain",
+      "url": "https://intellectclubonline-group.ru/llms.txt",
+      "description": "Описание сайта и список страниц."
+    },
+    {
+      "identifier": "urn:ai:intellectclubonline-group.ru:knowledge:sitemap",
+      "displayName": "Карта сайта (sitemap.xml)",
+      "type": "application/xml",
+      "url": "https://intellectclubonline-group.ru/sitemap.xml",
+      "description": "Все индексируемые страницы с датами."
+    },
+    {
+      "identifier": "urn:ai:intellectclubonline-group.ru:knowledge:home",
+      "displayName": "Главная страница",
+      "type": "text/html",
+      "url": "https://intellectclubonline-group.ru/",
+      "description": "Клуб онлайн, методика Super Jump и контакты. Русский язык."
+    },
+    {
+      "identifier": "urn:ai:intellectclubonline-group.ru:knowledge:home-ba",
+      "displayName": "Төп бит (башҡортса)",
+      "type": "text/html",
+      "url": "https://intellectclubonline-group.ru/ba/",
+      "description": "Онлайн клуб, Super Jump методикаһы һәм бәйләнеш. Башҡорт телендә."
+    }
+  ]
+}
