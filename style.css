@@ -36,3 +36,4 @@ footer .g{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(200
 #sj-consent button#sj-consent-yes{background:var(--y)}
 footer a#sj-cookie-settings{display:block}
 table.t{border-collapse:collapse;width:100%;font-size:15px;margin:14px 0;display:block;overflow-x:auto}table.t td,table.t th{border:1px solid #e6e1d8;padding:8px 10px;text-align:left;vertical-align:top}table.t th{background:var(--f)}
+.note{font-size:14px;color:var(--m);border-top:1px solid #e6e1d8;padding-top:12px;margin-top:28px}
